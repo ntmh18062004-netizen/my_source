@@ -1,0 +1,6 @@
+# Chỉ dùng cục bộ cho dev, không đưa vào Docker build
+node_modules/
+*.log
+
+# Test files
+test-*.json

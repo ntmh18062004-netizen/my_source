@@ -1,0 +1,11 @@
+{
+  "enableAllProjectMcpServers": true,
+  "permissions": {
+    "additionalDirectories": [
+      "../Sasuco/sasuco-accounting"
+    ],
+    "allow": [
+      "Bash(npx playwright install*)"
+    ]
+  }
+}

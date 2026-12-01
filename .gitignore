@@ -1,0 +1,5 @@
+# scheduled_tasks.lock - file lock runtime (session pid), khong phai noi dung can versioning
+scheduled_tasks.lock
+
+# mcp.json - phong truong hop repo nay cung dung config ket noi hub-mcp chua API key ca nhan
+mcp.json

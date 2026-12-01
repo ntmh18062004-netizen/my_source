@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl * http://localhost:5808/*)",
+      "Bash(curl * localhost:5808/*)",
+      "Bash(pkill *)",
+      "Bash(taskkill *)",
+      "Bash(powershell * Stop-Process *)",
+      "Bash(powershell * Get-Process * Stop-Process*)",
+      "PowerShell(Stop-Process *)",
+      "PowerShell(Get-Process * | Stop-Process *)",
+      "PowerShell(taskkill *)",
+      "Bash(node *scratchpad*)",
+      "Bash(node C:/Users/jdx-dev05/AppData/Local/Temp/claude/c--Users-jdx-dev05-Source-Sasuco-web/12c55d79-e5ce-4ba5-8550-a159dde90b55/scratchpad/bd-test/*)",
+      "Bash(node \"C:/Users/jdx-dev05/AppData/Local/Temp/claude/c--Users-jdx-dev05-Source-Sasuco-web/12c55d79-e5ce-4ba5-8550-a159dde90b55/scratchpad/bd-test/*)"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "submit-api-doc-validator",
+  "version": "1.0.0",
+  "description": "Công cụ validate tài liệu API Endpoint trước khi submit lên KiemThu — tuân thủ nghiêm ngặt skill submit-api-doc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node validate-submit.mjs",
+    "validate:file": "node validate-submit.mjs --file",
+    "validate:stdin": "node validate-submit.mjs --stdin"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

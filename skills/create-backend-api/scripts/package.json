@@ -1,0 +1,14 @@
+{
+  "name": "create-backend-api-checker",
+  "version": "1.0.0",
+  "description": "Công cụ kiểm tra tuân thủ skill create-backend-api — Controller/Service/DTO/Validator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node check-skill-create-backend-api.mjs",
+    "check:help": "node check-skill-create-backend-api.mjs --help"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

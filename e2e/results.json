@@ -1,0 +1,245 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\playwright.config.ts",
+    "rootDir": "C:/Users/jdx-dev05/Source/Sasuco-web/e2e",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/jdx-dev05/Source/Sasuco-web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/jdx-dev05/Source/Sasuco-web/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "e2e/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "taisanapp\\specs\\tai-san\\qua-trinh-su-dung-xoa-hoan-tac.spec.ts",
+      "file": "taisanapp/specs/tai-san/qua-trinh-su-dung-xoa-hoan-tac.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Quá trình sử dụng: xóa dòng = hoàn tác nghiệp vụ mới nhất",
+          "file": "taisanapp/specs/tai-san/qua-trinh-su-dung-xoa-hoan-tac.spec.ts",
+          "line": 38,
+          "column": 6,
+          "specs": [
+            {
+              "title": "UNDO-00: dựng tài sản và đánh dấu hỏng",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6984,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('btn_them_moi')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('btn_them_moi')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('btn_them_moi')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('btn_them_moi')\u001b[22m\n\n    at gotoDanhSachTaiSan (C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\e2e\\taisanapp\\helpers\\taisan.ts:18:50)\n    at createAsset (C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\e2e\\taisanapp\\helpers\\taisan.ts:177:3)\n    at C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\e2e\\taisanapp\\specs\\tai-san\\qua-trinh-su-dung-xoa-hoan-tac.spec.ts:55:5",
+                        "location": {
+                          "file": "C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\e2e\\taisanapp\\helpers\\taisan.ts",
+                          "column": 50,
+                          "line": 18
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mtaisanapp\\helpers\\taisan.ts:18\n\n\u001b[0m \u001b[90m 16 |\u001b[39m   \u001b[36mconst\u001b[39m alreadyOnList \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39murl()\u001b[33m.\u001b[39mincludes(\u001b[32m'danh-sach-tai-san'\u001b[39m)\n \u001b[90m 17 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mLIST_ROUTE\u001b[39m)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'btn_them_moi'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\n \u001b[90m    |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m   \u001b[90m// Cùng route chỉ đổi hash → trang không nạp lại và ô tìm kiếm giữ từ khóa cũ (danh sách trống): xóa từ khóa trước\u001b[39m\n \u001b[90m 20 |\u001b[39m   \u001b[36mif\u001b[39m (alreadyOnList) {\n \u001b[90m 21 |\u001b[39m     \u001b[90m// Đang chọn dòng thì thanh hành động thay ô tìm kiếm: bỏ chọn trước\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\e2e\\taisanapp\\helpers\\taisan.ts",
+                            "column": 50,
+                            "line": 18
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('btn_them_moi')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('btn_them_moi')\u001b[22m\n\n\n   at taisanapp\\helpers\\taisan.ts:18\n\n  16 |   const alreadyOnList = page.url().includes('danh-sach-tai-san')\n  17 |   await page.goto(LIST_ROUTE)\n> 18 |   await expect(page.getByTestId('btn_them_moi')).toBeVisible()\n     |                                                  ^\n  19 |   // Cùng route chỉ đổi hash → trang không nạp lại và ô tìm kiếm giữ từ khóa cũ (danh sách trống): xóa từ khóa trước\n  20 |   if (alreadyOnList) {\n  21 |     // Đang chọn dòng thì thanh hành động thay ô tìm kiếm: bỏ chọn trước\n    at gotoDanhSachTaiSan (C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\e2e\\taisanapp\\helpers\\taisan.ts:18:50)\n    at createAsset (C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\e2e\\taisanapp\\helpers\\taisan.ts:177:3)\n    at C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\e2e\\taisanapp\\specs\\tai-san\\qua-trinh-su-dung-xoa-hoan-tac.spec.ts:55:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-10-19T14:49:47.059Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\test-results\\taisanapp-specs-tai-san-qu-63725-ng-tài-sản-và-đánh-dấu-hỏng-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\test-results\\taisanapp-specs-tai-san-qu-63725-ng-tài-sản-và-đánh-dấu-hỏng-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\test-results\\taisanapp-specs-tai-san-qu-63725-ng-tài-sản-và-đánh-dấu-hỏng-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\test-results\\taisanapp-specs-tai-san-qu-63725-ng-tài-sản-và-đánh-dấu-hỏng-chromium\\test-failed-2.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\test-results\\taisanapp-specs-tai-san-qu-63725-ng-tài-sản-và-đánh-dấu-hỏng-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\test-results\\taisanapp-specs-tai-san-qu-63725-ng-tài-sản-và-đánh-dấu-hỏng-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\jdx-dev05\\Source\\Sasuco-web\\e2e\\taisanapp\\helpers\\taisan.ts",
+                        "column": 50,
+                        "line": 18
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4d9a783dd4ae7efc3307-5ab97b0700f213735a7a",
+              "file": "taisanapp/specs/tai-san/qua-trinh-su-dung-xoa-hoan-tac.spec.ts",
+              "line": 48,
+              "column": 3
+            },
+            {
+              "title": "UNDO-01: xóa dòng cũ (Ghi tăng) khi đã có dòng mới hơn → toast, không popup, dữ liệu giữ nguyên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-10-19T14:50:01.032Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4d9a783dd4ae7efc3307-884581b359089bd6a268",
+              "file": "taisanapp/specs/tai-san/qua-trinh-su-dung-xoa-hoan-tac.spec.ts",
+              "line": 61,
+              "column": 3
+            },
+            {
+              "title": "UNDO-02: xóa dòng Hỏng mới nhất → popup xác nhận → tài sản về tình trạng trước",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-10-19T14:50:01.032Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4d9a783dd4ae7efc3307-6a58b463d902558e3186",
+              "file": "taisanapp/specs/tai-san/qua-trinh-su-dung-xoa-hoan-tac.spec.ts",
+              "line": 72,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-10-19T14:49:46.473Z",
+    "duration": 14586.199999999999,
+    "expected": 0,
+    "skipped": 2,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

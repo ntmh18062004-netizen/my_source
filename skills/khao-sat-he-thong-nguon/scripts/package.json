@@ -1,0 +1,13 @@
+{
+  "name": "khao-sat-he-thong-nguon-scripts",
+  "version": "1.0.0",
+  "description": "Script Playwright lưu phiên đăng nhập và quét menu hệ thống nguồn — phục vụ skill khao-sat-he-thong-nguon",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "@playwright/test": ">=1.40.0"
+  }
+}

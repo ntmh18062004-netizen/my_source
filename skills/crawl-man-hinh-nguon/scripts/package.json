@@ -1,0 +1,13 @@
+{
+  "name": "crawl-man-hinh-nguon-scripts",
+  "version": "1.0.0",
+  "description": "Script Playwright crawl 3 lớp 1 màn hình hệ thống nguồn (lưới + form + popup con) kèm bắt network — phục vụ skill crawl-man-hinh-nguon",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "@playwright/test": ">=1.40.0"
+  }
+}

@@ -1,0 +1,1995 @@
+{
+  "version": "2.0.0",
+  "exportDate": "2026-09-22T10:30:05.0000000+07:00",
+  "exportedBy": "system",
+  "appType": 7,
+  "appTypeName": "TaiSan",
+  "totalMenus": 45,
+  "menus": [
+    {
+      "menuCode": "TAS_TONG_QUAN",
+      "menuName": "Tổng quan",
+      "menuNameEn": "Overview",
+      "description": "Quản lý tổng quan",
+      "icon": "LayoutDashboard",
+      "isTopMenu": true,
+      "isNavMenu": false,
+      "navMenuId": "dashboard",
+      "url": "/taisan/dashboard",
+      "displayOrder": 1,
+      "level": 0,
+      "target": 1,
+      "isActive": true,
+      "children": [
+        {
+          "menuCode": "TAS_TONG_QUAN_TONG_QUAN",
+          "menuName": "Tổng quan",
+          "menuNameEn": "Overview",
+          "description": "Quản lý tổng quan",
+          "icon": "LayoutDashboard",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_TONG_QUAN",
+          "navMenuId": "dashboard",
+          "url": "/taisan/dashboard",
+          "displayOrder": 1,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "TongQuan.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "menuCode": "TAS_DANH_MUC",
+      "menuName": "Danh mục",
+      "menuNameEn": "Categories",
+      "description": "Danh mục khách hàng và hàng hóa",
+      "icon": "Package",
+      "isTopMenu": true,
+      "isNavMenu": false,
+      "navMenuId": "tai-san",
+      "url": "/taisan/danh-sach-tai-san",
+      "displayOrder": 2,
+      "level": 0,
+      "target": 1,
+      "isActive": true,
+      "children": [
+        {
+          "menuCode": "TAS_DANH_MUC_DANH_SACH_TAI_SAN",
+          "menuName": "Danh sách tài sản",
+          "menuNameEn": "Danh sách tài sản",
+          "description": "Quản lý danh sách tài sản",
+          "icon": "Package",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_DANH_MUC",
+          "navMenuId": "danh-sach-tai-san",
+          "url": "/taisan/danh-sach-tai-san",
+          "displayOrder": 1,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "DanhMuc.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Thêm mới",
+              "description": "Cho phép: thêm mới",
+              "featureType": 2,
+              "permissionCode": "DanhMuc.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "view",
+              "featureName": "Xem chi tiết",
+              "description": "Cho phép: xem chi tiết",
+              "featureType": 1,
+              "permissionCode": "DanhMuc.RowView",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "import",
+              "featureName": "Import",
+              "description": "Cho phép: import",
+              "featureType": 6,
+              "permissionCode": "DanhMuc.BtnImport",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "export",
+              "featureName": "Export",
+              "description": "Cho phép: export",
+              "featureType": 5,
+              "permissionCode": "DanhMuc.BtnExport",
+              "isActive": true,
+              "sortOrder": 5
+            },
+            {
+              "featureCode": "table-settings",
+              "featureName": "Thiết lập bảng",
+              "description": "Cho phép: thiết lập bảng",
+              "featureType": 1,
+              "permissionCode": "DanhMuc.BtnTableSettings",
+              "isActive": true,
+              "sortOrder": 6
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_DANH_MUC_DANH_SACH_VAT_TU",
+          "menuName": "Danh sách vật tư",
+          "menuNameEn": "Danh sách vật tư",
+          "description": "Quản lý danh sách vật tư",
+          "icon": "Layers",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_DANH_MUC",
+          "navMenuId": "danh-sach-vat-tu",
+          "url": "/taisan/danh-sach-vat-tu",
+          "displayOrder": 2,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": []
+        },
+        {
+          "menuCode": "TAS_DANH_MUC_NHAP_XUAT_VAT_TU",
+          "menuName": "Nhập xuất vật tư",
+          "menuNameEn": "Nhập xuất vật tư",
+          "description": "Quản lý nhập xuất vật tư",
+          "icon": "ArrowLeftRight",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_DANH_MUC",
+          "navMenuId": "nhap-xuat-vat-tu",
+          "url": "/taisan/nhap-xuat-vat-tu",
+          "displayOrder": 3,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": []
+        },
+        {
+          "menuCode": "TAS_DANH_MUC_KIEM_KE",
+          "menuName": "Kiểm kê",
+          "menuNameEn": "Kiểm kê",
+          "description": "Quản lý kiểm kê",
+          "icon": "ClipboardCheck",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_DANH_MUC",
+          "navMenuId": "kiem-ke-vat-tu",
+          "url": "/taisan/kiem-ke-vat-tu",
+          "displayOrder": 4,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": []
+        },
+        {
+          "menuCode": "TAS_DANH_MUC_DANH_SACH_LINH_KIEN",
+          "menuName": "Danh sách linh kiện",
+          "menuNameEn": "Danh sách linh kiện",
+          "description": "Quản lý danh sách linh kiện",
+          "icon": "Puzzle",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_DANH_MUC",
+          "navMenuId": "danh-sach-linh-kien",
+          "url": "/taisan/danh-sach-linh-kien",
+          "displayOrder": 5,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": []
+        },
+        {
+          "menuCode": "TAS_DANH_MUC_KIEM_KE",
+          "menuName": "Kiểm kê",
+          "menuNameEn": "Kiểm kê",
+          "description": "Quản lý kiểm kê",
+          "icon": "ClipboardCheck",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_DANH_MUC",
+          "navMenuId": "kiem-ke-linh-kien",
+          "url": "/taisan/kiem-ke-linh-kien",
+          "displayOrder": 6,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": []
+        }
+      ]
+    },
+    {
+      "menuCode": "TAS_VAN_HANH",
+      "menuName": "Vận hành",
+      "menuNameEn": "Vận hành",
+      "description": "Quản lý vận hành",
+      "icon": "Wrench",
+      "isTopMenu": true,
+      "isNavMenu": false,
+      "navMenuId": "van-hanh",
+      "url": "/taisan/cap-phat-thu-hoi",
+      "displayOrder": 3,
+      "level": 0,
+      "target": 1,
+      "isActive": true,
+      "children": [
+        {
+          "menuCode": "TAS_VAN_HANH_CAP_PHAT_THU_HOI",
+          "menuName": "Cấp phát - Thu hồi",
+          "menuNameEn": "Cấp phát - Thu hồi",
+          "description": "Quản lý cấp phát - thu hồi",
+          "icon": "UserCheck",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_VAN_HANH",
+          "navMenuId": "cap-phat-thu-hoi",
+          "url": "/taisan/cap-phat-thu-hoi",
+          "displayOrder": 1,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": []
+        },
+        {
+          "menuCode": "TAS_VAN_HANH_VIEC_CAN_LAM",
+          "menuName": "Việc cần làm",
+          "menuNameEn": "Việc cần làm",
+          "description": "Quản lý việc cần làm",
+          "icon": "ListTodo",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_VAN_HANH",
+          "navMenuId": "viec-can-lam",
+          "url": "/taisan/viec-can-lam",
+          "displayOrder": 2,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": []
+        },
+        {
+          "menuCode": "TAS_VAN_HANH_DIEU_CHUYEN",
+          "menuName": "Điều chuyển",
+          "menuNameEn": "Điều chuyển",
+          "description": "Quản lý điều chuyển",
+          "icon": "ArrowLeftRight",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_VAN_HANH",
+          "navMenuId": "dieu-chuyen",
+          "url": "/taisan/dieu-chuyen",
+          "displayOrder": 3,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "VanHanh.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Thêm mới",
+              "description": "Cho phép: thêm mới",
+              "featureType": 2,
+              "permissionCode": "VanHanh.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "view",
+              "featureName": "Xem chi tiết",
+              "description": "Cho phép: xem chi tiết",
+              "featureType": 1,
+              "permissionCode": "VanHanh.RowView",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "edit",
+              "featureName": "Sửa",
+              "description": "Cho phép: sửa",
+              "featureType": 3,
+              "permissionCode": "VanHanh.RowEdit",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "submit",
+              "featureName": "Nộp phê duyệt",
+              "description": "Cho phép: nộp phê duyệt",
+              "featureType": 7,
+              "permissionCode": "VanHanh.RowSubmit",
+              "isActive": true,
+              "sortOrder": 5
+            },
+            {
+              "featureCode": "receive",
+              "featureName": "Xác nhận nhận",
+              "description": "Cho phép: xác nhận nhận",
+              "featureType": 1,
+              "permissionCode": "VanHanh.RowReceive",
+              "isActive": true,
+              "sortOrder": 6
+            },
+            {
+              "featureCode": "cancel",
+              "featureName": "Hủy",
+              "description": "Cho phép: hủy",
+              "featureType": 4,
+              "permissionCode": "VanHanh.RowCancel",
+              "isActive": true,
+              "sortOrder": 7
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_VAN_HANH_CHO_MUON",
+          "menuName": "Cho mượn",
+          "menuNameEn": "Cho mượn",
+          "description": "Quản lý cho mượn",
+          "icon": "HandHeart",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_VAN_HANH",
+          "navMenuId": "cho-muon",
+          "url": "/taisan/cho-muon",
+          "displayOrder": 4,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "VanHanh.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Thêm mới",
+              "description": "Cho phép: thêm mới",
+              "featureType": 2,
+              "permissionCode": "VanHanh.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "view",
+              "featureName": "Xem chi tiết",
+              "description": "Cho phép: xem chi tiết",
+              "featureType": 1,
+              "permissionCode": "VanHanh.RowView",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "edit",
+              "featureName": "Sửa",
+              "description": "Cho phép: sửa",
+              "featureType": 3,
+              "permissionCode": "VanHanh.RowEdit",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "submit",
+              "featureName": "Nộp duyệt",
+              "description": "Cho phép: nộp duyệt",
+              "featureType": 1,
+              "permissionCode": "VanHanh.RowSubmit",
+              "isActive": true,
+              "sortOrder": 5
+            },
+            {
+              "featureCode": "return",
+              "featureName": "Trả tài sản",
+              "description": "Cho phép: trả tài sản",
+              "featureType": 1,
+              "permissionCode": "VanHanh.RowReturn",
+              "isActive": true,
+              "sortOrder": 6
+            },
+            {
+              "featureCode": "extend",
+              "featureName": "Gia hạn",
+              "description": "Cho phép: gia hạn",
+              "featureType": 1,
+              "permissionCode": "VanHanh.RowExtend",
+              "isActive": true,
+              "sortOrder": 7
+            },
+            {
+              "featureCode": "cancel",
+              "featureName": "Hủy",
+              "description": "Cho phép: hủy",
+              "featureType": 4,
+              "permissionCode": "VanHanh.RowCancel",
+              "isActive": true,
+              "sortOrder": 8
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_VAN_HANH_THANH_LY",
+          "menuName": "Thanh lý",
+          "menuNameEn": "Thanh lý",
+          "description": "Quản lý thanh lý",
+          "icon": "Trash2",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_VAN_HANH",
+          "navMenuId": "thanh-ly",
+          "url": "/taisan/thanh-ly",
+          "displayOrder": 5,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": []
+        },
+        {
+          "menuCode": "TAS_VAN_HANH_SUA_CHUA",
+          "menuName": "Sửa chữa",
+          "menuNameEn": "Sửa chữa",
+          "description": "Quản lý sửa chữa",
+          "icon": "Wrench",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_VAN_HANH",
+          "navMenuId": "sua-chua",
+          "url": "/taisan/sua-chua",
+          "displayOrder": 6,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "VanHanh.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Thêm mới",
+              "description": "Cho phép: thêm mới",
+              "featureType": 2,
+              "permissionCode": "VanHanh.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "view",
+              "featureName": "Xem chi tiết",
+              "description": "Cho phép: xem chi tiết",
+              "featureType": 1,
+              "permissionCode": "VanHanh.RowView",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "edit",
+              "featureName": "Sửa",
+              "description": "Cho phép: sửa",
+              "featureType": 3,
+              "permissionCode": "VanHanh.RowEdit",
+              "isActive": true,
+              "sortOrder": 4
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_VAN_HANH_BAO_TRI_DINH_KY",
+          "menuName": "Bảo trì định kỳ",
+          "menuNameEn": "Bảo trì định kỳ",
+          "description": "Quản lý bảo trì định kỳ",
+          "icon": "CalendarClock",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_VAN_HANH",
+          "navMenuId": "bao-tri",
+          "url": "/taisan/bao-tri",
+          "displayOrder": 7,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": []
+        },
+        {
+          "menuCode": "TAS_VAN_HANH_BAO_DUONG_LINH_KIEN",
+          "menuName": "Bảo dưỡng linh kiện",
+          "menuNameEn": "Bảo dưỡng linh kiện",
+          "description": "Quản lý bảo dưỡng linh kiện",
+          "icon": "Puzzle",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_VAN_HANH",
+          "navMenuId": "bao-duong-linh-kien",
+          "url": "/taisan/bao-duong-linh-kien",
+          "displayOrder": 8,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": []
+        },
+        {
+          "menuCode": "TAS_VAN_HANH_KE_HOACH_MUA_SAM",
+          "menuName": "Kế hoạch mua sắm",
+          "menuNameEn": "Kế hoạch mua sắm",
+          "description": "Quản lý kế hoạch mua sắm",
+          "icon": "ClipboardList",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_VAN_HANH",
+          "navMenuId": "ke-hoach-mua-sam",
+          "url": "/taisan/ke-hoach-mua-sam",
+          "displayOrder": 9,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "VanHanh.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Thêm mới",
+              "description": "Cho phép: thêm mới",
+              "featureType": 2,
+              "permissionCode": "VanHanh.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "view",
+              "featureName": "Xem chi tiết",
+              "description": "Cho phép: xem chi tiết",
+              "featureType": 1,
+              "permissionCode": "VanHanh.RowView",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "edit",
+              "featureName": "Sửa",
+              "description": "Cho phép: sửa",
+              "featureType": 3,
+              "permissionCode": "VanHanh.RowEdit",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "receive",
+              "featureName": "Nhập kho",
+              "description": "Cho phép: nhập kho",
+              "featureType": 6,
+              "permissionCode": "VanHanh.RowReceive",
+              "isActive": true,
+              "sortOrder": 5
+            },
+            {
+              "featureCode": "delete",
+              "featureName": "Xóa",
+              "description": "Cho phép: xóa",
+              "featureType": 4,
+              "permissionCode": "VanHanh.RowDelete",
+              "isActive": true,
+              "sortOrder": 6
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_VAN_HANH_THANH_TOAN",
+          "menuName": "Thanh toán",
+          "menuNameEn": "Payments",
+          "description": "Quản lý thanh toán",
+          "icon": "CreditCard",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_VAN_HANH",
+          "navMenuId": "thanh-toan",
+          "url": "/taisan/thanh-toan",
+          "displayOrder": 10,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "VanHanh.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Thêm mới",
+              "description": "Cho phép: thêm mới",
+              "featureType": 2,
+              "permissionCode": "VanHanh.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "view",
+              "featureName": "Xem chi tiết",
+              "description": "Cho phép: xem chi tiết",
+              "featureType": 1,
+              "permissionCode": "VanHanh.RowView",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "submit",
+              "featureName": "Nộp duyệt",
+              "description": "Cho phép: nộp duyệt",
+              "featureType": 1,
+              "permissionCode": "VanHanh.RowSubmit",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "cancel",
+              "featureName": "Hủy",
+              "description": "Cho phép: hủy",
+              "featureType": 4,
+              "permissionCode": "VanHanh.RowCancel",
+              "isActive": true,
+              "sortOrder": 5
+            },
+            {
+              "featureCode": "mark-paid",
+              "featureName": "Đánh dấu đã thanh toán",
+              "description": "Cho phép: đánh dấu đã thanh toán",
+              "featureType": 1,
+              "permissionCode": "VanHanh.RowMarkPaid",
+              "isActive": true,
+              "sortOrder": 6
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_VAN_HANH_BAO_HIEM",
+          "menuName": "Bảo hiểm",
+          "menuNameEn": "Bảo hiểm",
+          "description": "Quản lý bảo hiểm",
+          "icon": "ShieldCheck",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_VAN_HANH",
+          "navMenuId": "bao-hiem",
+          "url": "/taisan/bao-hiem",
+          "displayOrder": 11,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "VanHanh.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Thêm mới",
+              "description": "Cho phép: thêm mới",
+              "featureType": 2,
+              "permissionCode": "VanHanh.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "view",
+              "featureName": "Xem chi tiết",
+              "description": "Cho phép: xem chi tiết",
+              "featureType": 1,
+              "permissionCode": "VanHanh.RowView",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "edit",
+              "featureName": "Sửa",
+              "description": "Cho phép: sửa",
+              "featureType": 3,
+              "permissionCode": "VanHanh.RowEdit",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "delete",
+              "featureName": "Xóa",
+              "description": "Cho phép: xóa",
+              "featureType": 4,
+              "permissionCode": "VanHanh.RowDelete",
+              "isActive": true,
+              "sortOrder": 5
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_VAN_HANH_BAO_CAO_CAP_PHAT",
+          "menuName": "Báo cáo cấp phát",
+          "menuNameEn": "Báo cáo cấp phát",
+          "description": "Quản lý báo cáo cấp phát",
+          "icon": "FileBarChart2",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_VAN_HANH",
+          "navMenuId": "bao-cao-cap-phat",
+          "url": "/taisan/bao-cao-cap-phat",
+          "displayOrder": 12,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": []
+        }
+      ]
+    },
+    {
+      "menuCode": "TAS_KIEM_KE",
+      "menuName": "Kiểm kê",
+      "menuNameEn": "Kiểm kê",
+      "description": "Quản lý kiểm kê",
+      "icon": "ClipboardCheck",
+      "isTopMenu": true,
+      "isNavMenu": false,
+      "navMenuId": "kiem-ke",
+      "url": "/taisan/kiem-ke",
+      "displayOrder": 4,
+      "level": 0,
+      "target": 1,
+      "isActive": true,
+      "children": [
+        {
+          "menuCode": "TAS_KIEM_KE_KIEM_KE",
+          "menuName": "Kiểm kê",
+          "menuNameEn": "Kiểm kê",
+          "description": "Quản lý kiểm kê",
+          "icon": "ClipboardCheck",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_KIEM_KE",
+          "navMenuId": "kiem-ke",
+          "url": "/taisan/kiem-ke",
+          "displayOrder": 1,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "KiemKe.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Thêm mới",
+              "description": "Cho phép: thêm mới",
+              "featureType": 2,
+              "permissionCode": "KiemKe.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "view",
+              "featureName": "Xem chi tiết",
+              "description": "Cho phép: xem chi tiết",
+              "featureType": 1,
+              "permissionCode": "KiemKe.RowView",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "execute",
+              "featureName": "Thực hiện KK",
+              "description": "Cho phép: thực hiện kk",
+              "featureType": 1,
+              "permissionCode": "KiemKe.RowExecute",
+              "isActive": true,
+              "sortOrder": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "menuCode": "TAS_PHE_DUYET",
+      "menuName": "Phê duyệt",
+      "menuNameEn": "Phê duyệt",
+      "description": "Quản lý phê duyệt",
+      "icon": "CheckSquare",
+      "isTopMenu": true,
+      "isNavMenu": false,
+      "navMenuId": "phe-duyet",
+      "url": "/taisan/phe-duyet",
+      "displayOrder": 5,
+      "level": 0,
+      "target": 1,
+      "isActive": true,
+      "children": [
+        {
+          "menuCode": "TAS_PHE_DUYET_PHE_DUYET_YEU_CAU",
+          "menuName": "Phê duyệt yêu cầu",
+          "menuNameEn": "Phê duyệt yêu cầu",
+          "description": "Quản lý phê duyệt yêu cầu",
+          "icon": "CheckSquare",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_PHE_DUYET",
+          "navMenuId": "phe-duyet",
+          "url": "/taisan/phe-duyet",
+          "displayOrder": 1,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "PheDuyet.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "view",
+              "featureName": "Xem chi tiết",
+              "description": "Cho phép: xem chi tiết",
+              "featureType": 1,
+              "permissionCode": "PheDuyet.RowView",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "approve",
+              "featureName": "Phê duyệt",
+              "description": "Cho phép: phê duyệt",
+              "featureType": 7,
+              "permissionCode": "PheDuyet.RowApprove",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "reject",
+              "featureName": "Từ chối",
+              "description": "Cho phép: từ chối",
+              "featureType": 1,
+              "permissionCode": "PheDuyet.RowReject",
+              "isActive": true,
+              "sortOrder": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "menuCode": "TAS_BAO_CAO",
+      "menuName": "Báo cáo",
+      "menuNameEn": "Reports",
+      "description": "Báo cáo tình hình sử dụng hóa đơn và chứng từ",
+      "icon": "BarChart3",
+      "isTopMenu": true,
+      "isNavMenu": false,
+      "navMenuId": "bao-cao",
+      "url": "/taisan/bao-cao",
+      "displayOrder": 6,
+      "level": 0,
+      "target": 1,
+      "isActive": true,
+      "children": [
+        {
+          "menuCode": "TAS_BAO_CAO_BAO_CAO_TONG_HOP",
+          "menuName": "Báo cáo tổng hợp",
+          "menuNameEn": "Báo cáo tổng hợp",
+          "description": "Quản lý báo cáo tổng hợp",
+          "icon": "BarChart3",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_BAO_CAO",
+          "navMenuId": "bao-cao",
+          "url": "/taisan/bao-cao",
+          "displayOrder": 1,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "BaoCao.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "export",
+              "featureName": "Xuất Excel",
+              "description": "Cho phép: xuất excel",
+              "featureType": 5,
+              "permissionCode": "BaoCao.BtnExport",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "back",
+              "featureName": "Quay lại",
+              "description": "Cho phép: quay lại",
+              "featureType": 1,
+              "permissionCode": "BaoCao.BtnBack",
+              "isActive": true,
+              "sortOrder": 3
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_BAO_CAO_KPI_HIEU_SUAT",
+          "menuName": "KPI & Hiệu suất",
+          "menuNameEn": "KPI & Hiệu suất",
+          "description": "Quản lý kpi & hiệu suất",
+          "icon": "TrendingUp",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_BAO_CAO",
+          "navMenuId": "kpi",
+          "url": "/taisan/kpi",
+          "displayOrder": 2,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "BaoCao.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "menuCode": "TAS_HE_THONG",
+      "menuName": "Hệ thống",
+      "menuNameEn": "Hệ thống",
+      "description": "Quản lý hệ thống",
+      "icon": "Settings",
+      "isTopMenu": true,
+      "isNavMenu": false,
+      "navMenuId": "he-thong",
+      "url": "/taisan/cau-hinh-workflow",
+      "displayOrder": 7,
+      "level": 0,
+      "target": 1,
+      "isActive": true,
+      "children": [
+        {
+          "menuCode": "TAS_HE_THONG_CAU_HINH_WORKFLOW",
+          "menuName": "Cấu hình Workflow",
+          "menuNameEn": "Cấu hình Workflow",
+          "description": "Quản lý cấu hình workflow",
+          "icon": "GitBranch",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_HE_THONG",
+          "navMenuId": "cau-hinh-workflow",
+          "url": "/taisan/cau-hinh-workflow",
+          "displayOrder": 1,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "HeThong.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Thêm mới",
+              "description": "Cho phép: thêm mới",
+              "featureType": 2,
+              "permissionCode": "HeThong.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "edit",
+              "featureName": "Sửa",
+              "description": "Cho phép: sửa",
+              "featureType": 3,
+              "permissionCode": "HeThong.RowEdit",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "delete",
+              "featureName": "Xóa",
+              "description": "Cho phép: xóa",
+              "featureType": 4,
+              "permissionCode": "HeThong.RowDelete",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "set-default",
+              "featureName": "Đặt mặc định",
+              "description": "Cho phép: đặt mặc định",
+              "featureType": 1,
+              "permissionCode": "HeThong.RowSetDefault",
+              "isActive": true,
+              "sortOrder": 5
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_HE_THONG_CAI_DAT_DON_VI",
+          "menuName": "Cài đặt Đơn vị",
+          "menuNameEn": "Cài đặt Đơn vị",
+          "description": "Quản lý cài đặt đơn vị",
+          "icon": "Settings2",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_HE_THONG",
+          "navMenuId": "cau-hinh-tenant",
+          "url": "/taisan/cau-hinh-tenant",
+          "displayOrder": 2,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "HeThong.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "edit",
+              "featureName": "Chỉnh sửa",
+              "description": "Cho phép: chỉnh sửa",
+              "featureType": 3,
+              "permissionCode": "HeThong.BtnEdit",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "save",
+              "featureName": "Lưu",
+              "description": "Cho phép: lưu",
+              "featureType": 1,
+              "permissionCode": "HeThong.BtnSave",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "cancel",
+              "featureName": "Hủy",
+              "description": "Cho phép: hủy",
+              "featureType": 4,
+              "permissionCode": "HeThong.BtnCancel",
+              "isActive": true,
+              "sortOrder": 4
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_HE_THONG_QUAN_LY_THIET_BI",
+          "menuName": "Quản lý thiết bị",
+          "menuNameEn": "Quản lý thiết bị",
+          "description": "Quản lý quản lý thiết bị",
+          "icon": "Cpu",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_HE_THONG",
+          "navMenuId": "quan-ly-agent",
+          "url": "/taisan/quan-ly-agent",
+          "displayOrder": 3,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": []
+        },
+        {
+          "menuCode": "TAS_HE_THONG_NHAT_KY_TRUY_CAP",
+          "menuName": "Nhật ký truy cập",
+          "menuNameEn": "Nhật ký truy cập",
+          "description": "Quản lý nhật ký truy cập",
+          "icon": "History",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_HE_THONG",
+          "navMenuId": "nhat-ky-truy-cap",
+          "url": "/taisan/nhat-ky-truy-cap",
+          "displayOrder": 4,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": []
+        },
+        {
+          "menuCode": "TAS_HE_THONG_PHAN_QUYEN_DU_LIEU",
+          "menuName": "Phân quyền dữ liệu",
+          "menuNameEn": "Phân quyền dữ liệu",
+          "description": "Quản lý phân quyền dữ liệu",
+          "icon": "Lock",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_HE_THONG",
+          "navMenuId": "phan-quyen-du-lieu",
+          "url": "/taisan/phan-quyen-du-lieu",
+          "displayOrder": 5,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": []
+        }
+      ]
+    },
+    {
+      "menuCode": "TAS_KHAC",
+      "menuName": "Khác",
+      "menuNameEn": "Khác",
+      "description": "Quản lý khác",
+      "icon": "FolderOpen",
+      "isTopMenu": true,
+      "isNavMenu": false,
+      "navMenuId": "danh-muc",
+      "url": "/taisan/vi-tri-tai-san",
+      "displayOrder": 8,
+      "level": 0,
+      "target": 1,
+      "isActive": true,
+      "children": [
+        {
+          "menuCode": "TAS_KHAC_VI_TRI_TAI_SAN",
+          "menuName": "Vị trí tài sản",
+          "menuNameEn": "Vị trí tài sản",
+          "description": "Quản lý vị trí tài sản",
+          "icon": "MapPin",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_KHAC",
+          "navMenuId": "vi-tri-tai-san",
+          "url": "/taisan/vi-tri-tai-san",
+          "displayOrder": 1,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "KhacVi.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Thêm mới",
+              "description": "Cho phép: thêm mới",
+              "featureType": 2,
+              "permissionCode": "KhacVi.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "edit",
+              "featureName": "Sửa",
+              "description": "Cho phép: sửa",
+              "featureType": 3,
+              "permissionCode": "KhacVi.RowEdit",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "delete",
+              "featureName": "Xóa",
+              "description": "Cho phép: xóa",
+              "featureType": 4,
+              "permissionCode": "KhacVi.RowDelete",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "import-excel",
+              "featureName": "Nhập từ Excel",
+              "description": "Cho phép: nhập từ excel",
+              "featureType": 6,
+              "permissionCode": "KhacVi.BtnImportExcel",
+              "isActive": true,
+              "sortOrder": 5
+            },
+            {
+              "featureCode": "export-excel",
+              "featureName": "Xuất Excel",
+              "description": "Cho phép: xuất excel",
+              "featureType": 5,
+              "permissionCode": "KhacVi.BtnExportExcel",
+              "isActive": true,
+              "sortOrder": 6
+            },
+            {
+              "featureCode": "table-settings",
+              "featureName": "Thiết lập bảng",
+              "description": "Cho phép: thiết lập bảng",
+              "featureType": 1,
+              "permissionCode": "KhacVi.BtnTableSettings",
+              "isActive": true,
+              "sortOrder": 7
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_KHAC_LOAI_TAI_SAN",
+          "menuName": "Loại tài sản",
+          "menuNameEn": "Loại tài sản",
+          "description": "Quản lý loại tài sản",
+          "icon": "Tags",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_KHAC",
+          "navMenuId": "loai-tai-san",
+          "url": "/taisan/loai-tai-san",
+          "displayOrder": 2,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "KhacLoai.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Thêm mới",
+              "description": "Cho phép: thêm mới",
+              "featureType": 2,
+              "permissionCode": "KhacLoai.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "edit",
+              "featureName": "Sửa",
+              "description": "Cho phép: sửa",
+              "featureType": 3,
+              "permissionCode": "KhacLoai.RowEdit",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "clone",
+              "featureName": "Nhân bản",
+              "description": "Cho phép: nhân bản",
+              "featureType": 1,
+              "permissionCode": "KhacLoai.RowClone",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "delete",
+              "featureName": "Xóa",
+              "description": "Cho phép: xóa",
+              "featureType": 4,
+              "permissionCode": "KhacLoai.RowDelete",
+              "isActive": true,
+              "sortOrder": 5
+            },
+            {
+              "featureCode": "filter",
+              "featureName": "Bộ lọc",
+              "description": "Cho phép: bộ lọc",
+              "featureType": 1,
+              "permissionCode": "KhacLoai.BtnFilter",
+              "isActive": true,
+              "sortOrder": 6
+            },
+            {
+              "featureCode": "import-excel",
+              "featureName": "Nhập từ Excel",
+              "description": "Cho phép: nhập từ excel",
+              "featureType": 6,
+              "permissionCode": "KhacLoai.BtnImportExcel",
+              "isActive": true,
+              "sortOrder": 7
+            },
+            {
+              "featureCode": "export-excel",
+              "featureName": "Xuất Excel",
+              "description": "Cho phép: xuất excel",
+              "featureType": 5,
+              "permissionCode": "KhacLoai.BtnExportExcel",
+              "isActive": true,
+              "sortOrder": 8
+            },
+            {
+              "featureCode": "table-settings",
+              "featureName": "Thiết lập bảng",
+              "description": "Cho phép: thiết lập bảng",
+              "featureType": 1,
+              "permissionCode": "KhacLoai.BtnTableSettings",
+              "isActive": true,
+              "sortOrder": 9
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_KHAC_NHOM_TAI_SAN",
+          "menuName": "Nhóm tài sản",
+          "menuNameEn": "Nhóm tài sản",
+          "description": "Quản lý nhóm tài sản",
+          "icon": "Boxes",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_KHAC",
+          "navMenuId": "nhom-tai-san",
+          "url": "/taisan/nhom-tai-san",
+          "displayOrder": 3,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "KhacNhom.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Thêm mới",
+              "description": "Cho phép: thêm mới",
+              "featureType": 2,
+              "permissionCode": "KhacNhom.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "edit",
+              "featureName": "Sửa",
+              "description": "Cho phép: sửa",
+              "featureType": 3,
+              "permissionCode": "KhacNhom.RowEdit",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "delete",
+              "featureName": "Xóa",
+              "description": "Cho phép: xóa",
+              "featureType": 4,
+              "permissionCode": "KhacNhom.RowDelete",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "filter",
+              "featureName": "Bộ lọc",
+              "description": "Cho phép: bộ lọc",
+              "featureType": 1,
+              "permissionCode": "KhacNhom.BtnFilter",
+              "isActive": true,
+              "sortOrder": 5
+            },
+            {
+              "featureCode": "import-excel",
+              "featureName": "Nhập từ Excel",
+              "description": "Cho phép: nhập từ excel",
+              "featureType": 6,
+              "permissionCode": "KhacNhom.BtnImportExcel",
+              "isActive": true,
+              "sortOrder": 6
+            },
+            {
+              "featureCode": "export-excel",
+              "featureName": "Xuất Excel",
+              "description": "Cho phép: xuất excel",
+              "featureType": 5,
+              "permissionCode": "KhacNhom.BtnExportExcel",
+              "isActive": true,
+              "sortOrder": 7
+            },
+            {
+              "featureCode": "table-settings",
+              "featureName": "Thiết lập bảng",
+              "description": "Cho phép: thiết lập bảng",
+              "featureType": 1,
+              "permissionCode": "KhacNhom.BtnTableSettings",
+              "isActive": true,
+              "sortOrder": 8
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_KHAC_NHA_CUNG_CAP",
+          "menuName": "Nhà cung cấp",
+          "menuNameEn": "Nhà cung cấp",
+          "description": "Quản lý nhà cung cấp",
+          "icon": "Truck",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_KHAC",
+          "navMenuId": "nha-cung-cap",
+          "url": "/taisan/nha-cung-cap",
+          "displayOrder": 4,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "KhacNha.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Thêm mới",
+              "description": "Cho phép: thêm mới",
+              "featureType": 2,
+              "permissionCode": "KhacNha.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "edit",
+              "featureName": "Sửa",
+              "description": "Cho phép: sửa",
+              "featureType": 3,
+              "permissionCode": "KhacNha.RowEdit",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "duplicate",
+              "featureName": "Nhân bản",
+              "description": "Cho phép: nhân bản",
+              "featureType": 1,
+              "permissionCode": "KhacNha.RowDuplicate",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "delete",
+              "featureName": "Xóa",
+              "description": "Cho phép: xóa",
+              "featureType": 4,
+              "permissionCode": "KhacNha.RowDelete",
+              "isActive": true,
+              "sortOrder": 5
+            },
+            {
+              "featureCode": "filter",
+              "featureName": "Bộ lọc",
+              "description": "Cho phép: bộ lọc",
+              "featureType": 1,
+              "permissionCode": "KhacNha.BtnFilter",
+              "isActive": true,
+              "sortOrder": 6
+            },
+            {
+              "featureCode": "import-excel",
+              "featureName": "Nhập từ Excel",
+              "description": "Cho phép: nhập từ excel",
+              "featureType": 6,
+              "permissionCode": "KhacNha.BtnImportExcel",
+              "isActive": true,
+              "sortOrder": 7
+            },
+            {
+              "featureCode": "export-excel",
+              "featureName": "Xuất Excel",
+              "description": "Cho phép: xuất excel",
+              "featureType": 5,
+              "permissionCode": "KhacNha.BtnExportExcel",
+              "isActive": true,
+              "sortOrder": 8
+            },
+            {
+              "featureCode": "table-settings",
+              "featureName": "Thiết lập bảng",
+              "description": "Cho phép: thiết lập bảng",
+              "featureType": 1,
+              "permissionCode": "KhacNha.BtnTableSettings",
+              "isActive": true,
+              "sortOrder": 9
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_KHAC_DINH_MUC_CAP_PHAT",
+          "menuName": "Định mức cấp phát",
+          "menuNameEn": "Định mức cấp phát",
+          "description": "Quản lý định mức cấp phát",
+          "icon": "Ruler",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_KHAC",
+          "navMenuId": "dinh-muc-cap-phat",
+          "url": "/taisan/dinh-muc-cap-phat",
+          "displayOrder": 5,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "KhacDinh.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Thêm mới",
+              "description": "Cho phép: thêm mới",
+              "featureType": 2,
+              "permissionCode": "KhacDinh.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "edit",
+              "featureName": "Sửa",
+              "description": "Cho phép: sửa",
+              "featureType": 3,
+              "permissionCode": "KhacDinh.RowEdit",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "delete",
+              "featureName": "Xóa",
+              "description": "Cho phép: xóa",
+              "featureType": 4,
+              "permissionCode": "KhacDinh.RowDelete",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "filter",
+              "featureName": "Bộ lọc",
+              "description": "Cho phép: bộ lọc",
+              "featureType": 1,
+              "permissionCode": "KhacDinh.BtnFilter",
+              "isActive": true,
+              "sortOrder": 5
+            },
+            {
+              "featureCode": "export-excel",
+              "featureName": "Xuất Excel",
+              "description": "Cho phép: xuất excel",
+              "featureType": 5,
+              "permissionCode": "KhacDinh.BtnExportExcel",
+              "isActive": true,
+              "sortOrder": 6
+            },
+            {
+              "featureCode": "table-settings",
+              "featureName": "Thiết lập bảng",
+              "description": "Cho phép: thiết lập bảng",
+              "featureType": 1,
+              "permissionCode": "KhacDinh.BtnTableSettings",
+              "isActive": true,
+              "sortOrder": 7
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_KHAC_THANH_VIEN",
+          "menuName": "Thành viên",
+          "menuNameEn": "Thành viên",
+          "description": "Quản lý thành viên",
+          "icon": "Users",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_KHAC",
+          "navMenuId": "thanh-vien",
+          "url": "/taisan/thanh-vien",
+          "displayOrder": 6,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "KhacThanh.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "sync-amis",
+              "featureName": "Đồng bộ từ AMIS",
+              "description": "Cho phép: đồng bộ từ amis",
+              "featureType": 1,
+              "permissionCode": "KhacThanh.BtnSyncAmis",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "filter",
+              "featureName": "Bộ lọc",
+              "description": "Cho phép: bộ lọc",
+              "featureType": 1,
+              "permissionCode": "KhacThanh.BtnFilter",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "select",
+              "featureName": "Chọn dòng",
+              "description": "Cho phép: chọn dòng",
+              "featureType": 1,
+              "permissionCode": "KhacThanh.RowSelect",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "export-excel",
+              "featureName": "Xuất Excel",
+              "description": "Cho phép: xuất excel",
+              "featureType": 5,
+              "permissionCode": "KhacThanh.BtnExportExcel",
+              "isActive": true,
+              "sortOrder": 5
+            },
+            {
+              "featureCode": "export-excel-selected",
+              "featureName": "Xuất Excel đã chọn",
+              "description": "Cho phép: xuất excel đã chọn",
+              "featureType": 5,
+              "permissionCode": "KhacThanh.BtnExportExcelSelected",
+              "isActive": true,
+              "sortOrder": 6
+            },
+            {
+              "featureCode": "table-settings",
+              "featureName": "Thiết lập bảng",
+              "description": "Cho phép: thiết lập bảng",
+              "featureType": 1,
+              "permissionCode": "KhacThanh.BtnTableSettings",
+              "isActive": true,
+              "sortOrder": 7
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_KHAC_VI_TRI_CONG_VIEC",
+          "menuName": "Vị trí công việc",
+          "menuNameEn": "Vị trí công việc",
+          "description": "Quản lý vị trí công việc",
+          "icon": "Briefcase",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_KHAC",
+          "navMenuId": "vi-tri-cong-viec",
+          "url": "/taisan/vi-tri-cong-viec",
+          "displayOrder": 7,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "KhacVi.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "sync-amis",
+              "featureName": "Đồng bộ từ AMIS",
+              "description": "Cho phép: đồng bộ từ amis",
+              "featureType": 1,
+              "permissionCode": "KhacVi.BtnSyncAmis",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "filter",
+              "featureName": "Bộ lọc",
+              "description": "Cho phép: bộ lọc",
+              "featureType": 1,
+              "permissionCode": "KhacVi.BtnFilter",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "select",
+              "featureName": "Chọn dòng",
+              "description": "Cho phép: chọn dòng",
+              "featureType": 1,
+              "permissionCode": "KhacVi.RowSelect",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "view",
+              "featureName": "Xem chi tiết",
+              "description": "Cho phép: xem chi tiết",
+              "featureType": 1,
+              "permissionCode": "KhacVi.RowView",
+              "isActive": true,
+              "sortOrder": 5
+            },
+            {
+              "featureCode": "export-excel",
+              "featureName": "Xuất Excel",
+              "description": "Cho phép: xuất excel",
+              "featureType": 5,
+              "permissionCode": "KhacVi.BtnExportExcel",
+              "isActive": true,
+              "sortOrder": 6
+            },
+            {
+              "featureCode": "export-excel-selected",
+              "featureName": "Xuất Excel đã chọn",
+              "description": "Cho phép: xuất excel đã chọn",
+              "featureType": 5,
+              "permissionCode": "KhacVi.BtnExportExcelSelected",
+              "isActive": true,
+              "sortOrder": 7
+            },
+            {
+              "featureCode": "table-settings",
+              "featureName": "Thiết lập bảng",
+              "description": "Cho phép: thiết lập bảng",
+              "featureType": 1,
+              "permissionCode": "KhacVi.BtnTableSettings",
+              "isActive": true,
+              "sortOrder": 8
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_KHAC_CO_CAU_TO_CHUC",
+          "menuName": "Cơ cấu tổ chức",
+          "menuNameEn": "Cơ cấu tổ chức",
+          "description": "Quản lý cơ cấu tổ chức",
+          "icon": "Network",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_KHAC",
+          "navMenuId": "co-cau-to-chuc",
+          "url": "/taisan/co-cau-to-chuc",
+          "displayOrder": 8,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "KhacCo.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "sync-amis",
+              "featureName": "Đồng bộ từ AMIS",
+              "description": "Cho phép: đồng bộ từ amis",
+              "featureType": 1,
+              "permissionCode": "KhacCo.BtnSyncAmis",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "quan-ly-tai-san",
+              "featureName": "Phân cấp quản lý tài sản",
+              "description": "Cho phép: phân cấp quản lý tài sản",
+              "featureType": 1,
+              "permissionCode": "KhacCo.BtnQuanLyTaiSan",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "edit",
+              "featureName": "Sửa",
+              "description": "Cho phép: sửa",
+              "featureType": 3,
+              "permissionCode": "KhacCo.RowEdit",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "filter",
+              "featureName": "Bộ lọc",
+              "description": "Cho phép: bộ lọc",
+              "featureType": 1,
+              "permissionCode": "KhacCo.BtnFilter",
+              "isActive": true,
+              "sortOrder": 5
+            },
+            {
+              "featureCode": "export-excel",
+              "featureName": "Xuất Excel",
+              "description": "Cho phép: xuất excel",
+              "featureType": 5,
+              "permissionCode": "KhacCo.BtnExportExcel",
+              "isActive": true,
+              "sortOrder": 6
+            },
+            {
+              "featureCode": "table-settings",
+              "featureName": "Thiết lập bảng",
+              "description": "Cho phép: thiết lập bảng",
+              "featureType": 1,
+              "permissionCode": "KhacCo.BtnTableSettings",
+              "isActive": true,
+              "sortOrder": 7
+            }
+          ]
+        },
+        {
+          "menuCode": "TAS_KHAC_MAU_VAN_BAN",
+          "menuName": "Mẫu văn bản",
+          "menuNameEn": "Mẫu văn bản",
+          "description": "Quản lý mẫu văn bản",
+          "icon": "FileText",
+          "isTopMenu": false,
+          "isNavMenu": true,
+          "parentMenuCode": "TAS_KHAC",
+          "navMenuId": "template",
+          "url": "/taisan/template",
+          "displayOrder": 9,
+          "level": 1,
+          "target": 1,
+          "isActive": true,
+          "features": [
+            {
+              "featureCode": "refresh",
+              "featureName": "Làm mới",
+              "description": "Cho phép: làm mới",
+              "featureType": 1,
+              "permissionCode": "KhacMau.BtnRefresh",
+              "isActive": true,
+              "sortOrder": 1
+            },
+            {
+              "featureCode": "create",
+              "featureName": "Tải lên",
+              "description": "Cho phép: tải lên",
+              "featureType": 6,
+              "permissionCode": "KhacMau.BtnCreate",
+              "isActive": true,
+              "sortOrder": 2
+            },
+            {
+              "featureCode": "rename",
+              "featureName": "Sửa tên mẫu",
+              "description": "Cho phép: sửa tên mẫu",
+              "featureType": 3,
+              "permissionCode": "KhacMau.RowRename",
+              "isActive": true,
+              "sortOrder": 3
+            },
+            {
+              "featureCode": "delete",
+              "featureName": "Xóa",
+              "description": "Cho phép: xóa",
+              "featureType": 4,
+              "permissionCode": "KhacMau.RowDelete",
+              "isActive": true,
+              "sortOrder": 4
+            },
+            {
+              "featureCode": "download",
+              "featureName": "Tải xuống",
+              "description": "Cho phép: tải xuống",
+              "featureType": 5,
+              "permissionCode": "KhacMau.RowDownload",
+              "isActive": true,
+              "sortOrder": 5
+            },
+            {
+              "featureCode": "export-excel",
+              "featureName": "Xuất Excel",
+              "description": "Cho phép: xuất excel",
+              "featureType": 5,
+              "permissionCode": "KhacMau.BtnExportExcel",
+              "isActive": true,
+              "sortOrder": 6
+            },
+            {
+              "featureCode": "table-settings",
+              "featureName": "Thiết lập bảng",
+              "description": "Cho phép: thiết lập bảng",
+              "featureType": 1,
+              "permissionCode": "KhacMau.BtnTableSettings",
+              "isActive": true,
+              "sortOrder": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
